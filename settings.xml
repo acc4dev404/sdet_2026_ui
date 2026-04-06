@@ -1,0 +1,5 @@
+<settings>
+    <pluginGroups>
+        <pluginGroup>io.qameta.allure</pluginGroup>
+    </pluginGroups>
+</settings>
